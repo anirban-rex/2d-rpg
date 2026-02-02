@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 607f6fdd4bce49b478b4a68475bb80eb, type: 3}
+  m_Name: Quest_Kill_5_Ememies
+  m_EditorClassIdentifier: 
+  Name: Enemy Hunter
+  ID: Kill5Enemy
+  QuestGoal: 5
+  Description: Track down and defeat 5 enemies.
+  GoldReward: 50
+  ExpReward: 50
+  ItemReward:
+    Item: {fileID: 11400000, guid: d255e102a27dcef49881d10109068f5f, type: 2}
+    Quantity: 10
+  CurrentStatus: 2
+  QuestCompleted: 1
+  QuestAccepted: 1

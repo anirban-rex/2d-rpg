@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity Projects\\2D RPG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\Unity Projects\\2D RPG\\assets\\scripts\\inventory\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\inventory\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|d:\\unity projects\\2d rpg\\assets\\scripts\\crafting\\craftingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\crafting\\craftingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|d:\\unity projects\\2d rpg\\assets\\scripts\\managers\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|d:\\unity projects\\2d rpg\\assets\\scripts\\npc\\npcinteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npc\\npcinteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|d:\\unity projects\\2d rpg\\assets\\scripts\\npc\\npcdialogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npc\\npcdialogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\Unity Projects\\2D RPG\\assets\\scripts\\crafting\\recipecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\crafting\\recipecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\Unity Projects\\2D RPG\\assets\\scripts\\crafting\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\crafting\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\Unity Projects\\2D RPG\\assets\\scripts\\crafting\\recipelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\crafting\\recipelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Managers\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\UIManager.cs",
+              "ToolTip": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Managers\\UIManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\UIManager.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAIA2wEwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T10:25:26.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NPCInteraction.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\NPC\\NPCInteraction.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NPC\\NPCInteraction.cs",
+              "ToolTip": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\NPC\\NPCInteraction.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NPC\\NPCInteraction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T10:25:14.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NPCDialogue.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\NPC\\NPCDialogue.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NPC\\NPCDialogue.cs",
+              "ToolTip": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\NPC\\NPCDialogue.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NPC\\NPCDialogue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T10:24:07.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Inventory\\Inventory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Inventory\\Inventory.cs",
+              "ToolTip": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Inventory\\Inventory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Inventory\\Inventory.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAgwLsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T11:19:05.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CraftingManager.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Crafting\\CraftingManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Crafting\\CraftingManager.cs",
+              "ToolTip": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Crafting\\CraftingManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Crafting\\CraftingManager.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T11:02:48.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecipeCard.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Crafting\\RecipeCard.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Crafting\\RecipeCard.cs",
+              "ToolTip": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Crafting\\RecipeCard.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Crafting\\RecipeCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T10:48:34.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RecipeList.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Crafting\\RecipeList.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Crafting\\RecipeList.cs",
+              "ToolTip": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Crafting\\RecipeList.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Crafting\\RecipeList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T10:40:06.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Recipe.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Crafting\\Recipe.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Crafting\\Recipe.cs",
+              "ToolTip": "D:\\Unity Projects\\2D RPG\\Assets\\Scripts\\Crafting\\Recipe.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Crafting\\Recipe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T10:37:20.86Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
